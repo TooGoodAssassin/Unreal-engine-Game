@@ -1,0 +1,14 @@
+{
+	"BuildId": "25360045",
+	"Modules": 
+	{
+		"AGSGraphEditor": "UnrealEditor-AGSGraphEditor.dll",
+		"AGSGraphRuntime": "UnrealEditor-AGSGraphRuntime.dll",
+		"AscentDialogueSystem": "UnrealEditor-AscentDialogueSystem.dll",
+		"AscentDialogueSystemEditor": "UnrealEditor-AscentDialogueSystemEditor.dll",
+		"AscentQuestSystem": "UnrealEditor-AscentQuestSystem.dll",
+		"AscentQuestSystemEditor": "UnrealEditor-AscentQuestSystemEditor.dll",
+		"AscentStateMachine": "UnrealEditor-AscentStateMachine.dll",
+		"AscentStateMachineEditor": "UnrealEditor-AscentStateMachineEditor.dll"
+	}
+}

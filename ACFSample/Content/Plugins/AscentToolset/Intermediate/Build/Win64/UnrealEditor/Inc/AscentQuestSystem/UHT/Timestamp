@@ -1,0 +1,13 @@
+D:\build\U5M-Marketplace\Sync\LocalBuilds\PluginTemp\HostProject\Plugins\AscentToolset\Source\AscentQuestSystem\Public\AQSQuestFunctionLibrary.h
+D:\build\U5M-Marketplace\Sync\LocalBuilds\PluginTemp\HostProject\Plugins\AscentToolset\Source\AscentQuestSystem\Public\AQSQuestManagerComponent.h
+D:\build\U5M-Marketplace\Sync\LocalBuilds\PluginTemp\HostProject\Plugins\AscentToolset\Source\AscentQuestSystem\Public\AQSQuestObjective.h
+D:\build\U5M-Marketplace\Sync\LocalBuilds\PluginTemp\HostProject\Plugins\AscentToolset\Source\AscentQuestSystem\Public\AQSQuestTargetComponent.h
+D:\build\U5M-Marketplace\Sync\LocalBuilds\PluginTemp\HostProject\Plugins\AscentToolset\Source\AscentQuestSystem\Public\AQSTypes.h
+D:\build\U5M-Marketplace\Sync\LocalBuilds\PluginTemp\HostProject\Plugins\AscentToolset\Source\AscentQuestSystem\Public\Graph\AQSBaseNode.h
+D:\build\U5M-Marketplace\Sync\LocalBuilds\PluginTemp\HostProject\Plugins\AscentToolset\Source\AscentQuestSystem\Public\Graph\AQSEdge.h
+D:\build\U5M-Marketplace\Sync\LocalBuilds\PluginTemp\HostProject\Plugins\AscentToolset\Source\AscentQuestSystem\Public\Graph\AQSFinishQuestNode.h
+D:\build\U5M-Marketplace\Sync\LocalBuilds\PluginTemp\HostProject\Plugins\AscentToolset\Source\AscentQuestSystem\Public\Graph\AQSObjectiveNode.h
+D:\build\U5M-Marketplace\Sync\LocalBuilds\PluginTemp\HostProject\Plugins\AscentToolset\Source\AscentQuestSystem\Public\Graph\AQSQuest.h
+D:\build\U5M-Marketplace\Sync\LocalBuilds\PluginTemp\HostProject\Plugins\AscentToolset\Source\AscentQuestSystem\Public\Graph\AQSQuestFailedNode.h
+D:\build\U5M-Marketplace\Sync\LocalBuilds\PluginTemp\HostProject\Plugins\AscentToolset\Source\AscentQuestSystem\Public\Graph\AQSQuestSuccededNode.h
+D:\build\U5M-Marketplace\Sync\LocalBuilds\PluginTemp\HostProject\Plugins\AscentToolset\Source\AscentQuestSystem\Public\Graph\AQSStartQuestNode.h

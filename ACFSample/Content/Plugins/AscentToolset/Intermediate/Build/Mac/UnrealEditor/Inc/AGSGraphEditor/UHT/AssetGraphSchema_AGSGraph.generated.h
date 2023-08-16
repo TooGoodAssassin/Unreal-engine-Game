@@ -1,0 +1,114 @@
+// Copyright Epic Games, Inc. All Rights Reserved.
+/*===========================================================================
+	Generated code exported from UnrealHeaderTool.
+	DO NOT modify this manually! Edit the corresponding .h files instead!
+===========================================================================*/
+
+// IWYU pragma: private, include "AssetEditor/AssetGraphSchema_AGSGraph.h"
+#include "UObject/ObjectMacros.h"
+#include "UObject/ScriptMacros.h"
+
+PRAGMA_DISABLE_DEPRECATION_WARNINGS
+#ifdef AGSGRAPHEDITOR_AssetGraphSchema_AGSGraph_generated_h
+#error "AssetGraphSchema_AGSGraph.generated.h already included, missing '#pragma once' in AssetGraphSchema_AGSGraph.h"
+#endif
+#define AGSGRAPHEDITOR_AssetGraphSchema_AGSGraph_generated_h
+
+#define FID_Build_U5M_Marketplace_Mac_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentGraphSystemEditor_Private_AssetEditor_AssetGraphSchema_AGSGraph_h_20_GENERATED_BODY \
+	friend struct Z_Construct_UScriptStruct_FAssetSchemaAction_AGSGraph_NewNode_Statics; \
+	static class UScriptStruct* StaticStruct(); \
+	typedef FEdGraphSchemaAction Super;
+
+
+template<> AGSGRAPHEDITOR_API UScriptStruct* StaticStruct<struct FAssetSchemaAction_AGSGraph_NewNode>();
+
+#define FID_Build_U5M_Marketplace_Mac_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentGraphSystemEditor_Private_AssetEditor_AssetGraphSchema_AGSGraph_h_36_GENERATED_BODY \
+	friend struct Z_Construct_UScriptStruct_FAssetSchemaAction_AGSGraph_NewEdge_Statics; \
+	static class UScriptStruct* StaticStruct(); \
+	typedef FEdGraphSchemaAction Super;
+
+
+template<> AGSGRAPHEDITOR_API UScriptStruct* StaticStruct<struct FAssetSchemaAction_AGSGraph_NewEdge>();
+
+#define FID_Build_U5M_Marketplace_Mac_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentGraphSystemEditor_Private_AssetEditor_AssetGraphSchema_AGSGraph_h_52_SPARSE_DATA
+#define FID_Build_U5M_Marketplace_Mac_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentGraphSystemEditor_Private_AssetEditor_AssetGraphSchema_AGSGraph_h_52_RPC_WRAPPERS
+#define FID_Build_U5M_Marketplace_Mac_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentGraphSystemEditor_Private_AssetEditor_AssetGraphSchema_AGSGraph_h_52_RPC_WRAPPERS_NO_PURE_DECLS
+#define FID_Build_U5M_Marketplace_Mac_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentGraphSystemEditor_Private_AssetEditor_AssetGraphSchema_AGSGraph_h_52_ACCESSORS
+#define FID_Build_U5M_Marketplace_Mac_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentGraphSystemEditor_Private_AssetEditor_AssetGraphSchema_AGSGraph_h_52_INCLASS_NO_PURE_DECLS \
+private: \
+	static void StaticRegisterNativesUAssetGraphSchema_AGSGraph(); \
+	friend struct Z_Construct_UClass_UAssetGraphSchema_AGSGraph_Statics; \
+public: \
+	DECLARE_CLASS(UAssetGraphSchema_AGSGraph, UEdGraphSchema, COMPILED_IN_FLAGS(0), CASTCLASS_None, TEXT("/Script/AGSGraphEditor"), AGSGRAPHEDITOR_API) \
+	DECLARE_SERIALIZER(UAssetGraphSchema_AGSGraph)
+
+
+#define FID_Build_U5M_Marketplace_Mac_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentGraphSystemEditor_Private_AssetEditor_AssetGraphSchema_AGSGraph_h_52_INCLASS \
+private: \
+	static void StaticRegisterNativesUAssetGraphSchema_AGSGraph(); \
+	friend struct Z_Construct_UClass_UAssetGraphSchema_AGSGraph_Statics; \
+public: \
+	DECLARE_CLASS(UAssetGraphSchema_AGSGraph, UEdGraphSchema, COMPILED_IN_FLAGS(0), CASTCLASS_None, TEXT("/Script/AGSGraphEditor"), AGSGRAPHEDITOR_API) \
+	DECLARE_SERIALIZER(UAssetGraphSchema_AGSGraph)
+
+
+#define FID_Build_U5M_Marketplace_Mac_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentGraphSystemEditor_Private_AssetEditor_AssetGraphSchema_AGSGraph_h_52_STANDARD_CONSTRUCTORS \
+	/** Standard constructor, called after all reflected properties have been initialized */ \
+	AGSGRAPHEDITOR_API UAssetGraphSchema_AGSGraph(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get()); \
+	DEFINE_DEFAULT_OBJECT_INITIALIZER_CONSTRUCTOR_CALL(UAssetGraphSchema_AGSGraph) \
+	DECLARE_VTABLE_PTR_HELPER_CTOR(AGSGRAPHEDITOR_API, UAssetGraphSchema_AGSGraph); \
+	DEFINE_VTABLE_PTR_HELPER_CTOR_CALLER(UAssetGraphSchema_AGSGraph); \
+private: \
+	/** Private move- and copy-constructors, should never be used */ \
+	AGSGRAPHEDITOR_API UAssetGraphSchema_AGSGraph(UAssetGraphSchema_AGSGraph&&); \
+	AGSGRAPHEDITOR_API UAssetGraphSchema_AGSGraph(const UAssetGraphSchema_AGSGraph&); \
+public: \
+	AGSGRAPHEDITOR_API virtual ~UAssetGraphSchema_AGSGraph();
+
+
+#define FID_Build_U5M_Marketplace_Mac_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentGraphSystemEditor_Private_AssetEditor_AssetGraphSchema_AGSGraph_h_52_ENHANCED_CONSTRUCTORS \
+	/** Standard constructor, called after all reflected properties have been initialized */ \
+	AGSGRAPHEDITOR_API UAssetGraphSchema_AGSGraph(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get()); \
+private: \
+	/** Private move- and copy-constructors, should never be used */ \
+	AGSGRAPHEDITOR_API UAssetGraphSchema_AGSGraph(UAssetGraphSchema_AGSGraph&&); \
+	AGSGRAPHEDITOR_API UAssetGraphSchema_AGSGraph(const UAssetGraphSchema_AGSGraph&); \
+public: \
+	DECLARE_VTABLE_PTR_HELPER_CTOR(AGSGRAPHEDITOR_API, UAssetGraphSchema_AGSGraph); \
+	DEFINE_VTABLE_PTR_HELPER_CTOR_CALLER(UAssetGraphSchema_AGSGraph); \
+	DEFINE_DEFAULT_OBJECT_INITIALIZER_CONSTRUCTOR_CALL(UAssetGraphSchema_AGSGraph) \
+	AGSGRAPHEDITOR_API virtual ~UAssetGraphSchema_AGSGraph();
+
+
+#define FID_Build_U5M_Marketplace_Mac_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentGraphSystemEditor_Private_AssetEditor_AssetGraphSchema_AGSGraph_h_50_PROLOG
+#define FID_Build_U5M_Marketplace_Mac_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentGraphSystemEditor_Private_AssetEditor_AssetGraphSchema_AGSGraph_h_52_GENERATED_BODY_LEGACY \
+PRAGMA_DISABLE_DEPRECATION_WARNINGS \
+public: \
+	FID_Build_U5M_Marketplace_Mac_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentGraphSystemEditor_Private_AssetEditor_AssetGraphSchema_AGSGraph_h_52_SPARSE_DATA \
+	FID_Build_U5M_Marketplace_Mac_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentGraphSystemEditor_Private_AssetEditor_AssetGraphSchema_AGSGraph_h_52_RPC_WRAPPERS \
+	FID_Build_U5M_Marketplace_Mac_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentGraphSystemEditor_Private_AssetEditor_AssetGraphSchema_AGSGraph_h_52_ACCESSORS \
+	FID_Build_U5M_Marketplace_Mac_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentGraphSystemEditor_Private_AssetEditor_AssetGraphSchema_AGSGraph_h_52_INCLASS \
+	FID_Build_U5M_Marketplace_Mac_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentGraphSystemEditor_Private_AssetEditor_AssetGraphSchema_AGSGraph_h_52_STANDARD_CONSTRUCTORS \
+public: \
+PRAGMA_ENABLE_DEPRECATION_WARNINGS
+
+
+#define FID_Build_U5M_Marketplace_Mac_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentGraphSystemEditor_Private_AssetEditor_AssetGraphSchema_AGSGraph_h_52_GENERATED_BODY \
+PRAGMA_DISABLE_DEPRECATION_WARNINGS \
+public: \
+	FID_Build_U5M_Marketplace_Mac_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentGraphSystemEditor_Private_AssetEditor_AssetGraphSchema_AGSGraph_h_52_SPARSE_DATA \
+	FID_Build_U5M_Marketplace_Mac_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentGraphSystemEditor_Private_AssetEditor_AssetGraphSchema_AGSGraph_h_52_RPC_WRAPPERS_NO_PURE_DECLS \
+	FID_Build_U5M_Marketplace_Mac_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentGraphSystemEditor_Private_AssetEditor_AssetGraphSchema_AGSGraph_h_52_ACCESSORS \
+	FID_Build_U5M_Marketplace_Mac_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentGraphSystemEditor_Private_AssetEditor_AssetGraphSchema_AGSGraph_h_52_INCLASS_NO_PURE_DECLS \
+	FID_Build_U5M_Marketplace_Mac_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentGraphSystemEditor_Private_AssetEditor_AssetGraphSchema_AGSGraph_h_52_ENHANCED_CONSTRUCTORS \
+private: \
+PRAGMA_ENABLE_DEPRECATION_WARNINGS
+
+
+template<> AGSGRAPHEDITOR_API UClass* StaticClass<class UAssetGraphSchema_AGSGraph>();
+
+#undef CURRENT_FILE_ID
+#define CURRENT_FILE_ID FID_Build_U5M_Marketplace_Mac_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentGraphSystemEditor_Private_AssetEditor_AssetGraphSchema_AGSGraph_h
+
+
+PRAGMA_ENABLE_DEPRECATION_WARNINGS

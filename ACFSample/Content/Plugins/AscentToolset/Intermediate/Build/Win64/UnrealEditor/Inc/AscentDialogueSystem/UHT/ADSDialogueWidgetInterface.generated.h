@@ -1,0 +1,136 @@
+// Copyright Epic Games, Inc. All Rights Reserved.
+/*===========================================================================
+	Generated code exported from UnrealHeaderTool.
+	DO NOT modify this manually! Edit the corresponding .h files instead!
+===========================================================================*/
+
+// IWYU pragma: private, include "ADSDialogueWidgetInterface.h"
+#include "UObject/ObjectMacros.h"
+#include "UObject/ScriptMacros.h"
+
+PRAGMA_DISABLE_DEPRECATION_WARNINGS
+class UADSDialogue;
+#ifdef ASCENTDIALOGUESYSTEM_ADSDialogueWidgetInterface_generated_h
+#error "ADSDialogueWidgetInterface.generated.h already included, missing '#pragma once' in ADSDialogueWidgetInterface.h"
+#endif
+#define ASCENTDIALOGUESYSTEM_ADSDialogueWidgetInterface_generated_h
+
+#define FID_build_U5M_Marketplace_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentDialogueSystem_Public_ADSDialogueWidgetInterface_h_16_SPARSE_DATA
+#define FID_build_U5M_Marketplace_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentDialogueSystem_Public_ADSDialogueWidgetInterface_h_16_RPC_WRAPPERS \
+	virtual void SetupWithDialogue_Implementation(UADSDialogue* dialogueToPlay) {}; \
+ \
+	DECLARE_FUNCTION(execSetupWithDialogue);
+
+
+#define FID_build_U5M_Marketplace_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentDialogueSystem_Public_ADSDialogueWidgetInterface_h_16_RPC_WRAPPERS_NO_PURE_DECLS \
+	virtual void SetupWithDialogue_Implementation(UADSDialogue* dialogueToPlay) {}; \
+ \
+	DECLARE_FUNCTION(execSetupWithDialogue);
+
+
+#define FID_build_U5M_Marketplace_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentDialogueSystem_Public_ADSDialogueWidgetInterface_h_16_ACCESSORS
+#define FID_build_U5M_Marketplace_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentDialogueSystem_Public_ADSDialogueWidgetInterface_h_16_CALLBACK_WRAPPERS
+#define FID_build_U5M_Marketplace_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentDialogueSystem_Public_ADSDialogueWidgetInterface_h_16_STANDARD_CONSTRUCTORS \
+	/** Standard constructor, called after all reflected properties have been initialized */ \
+	NO_API UADSDialogueWidgetInterface(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get()); \
+	DEFINE_ABSTRACT_DEFAULT_OBJECT_INITIALIZER_CONSTRUCTOR_CALL(UADSDialogueWidgetInterface) \
+	DECLARE_VTABLE_PTR_HELPER_CTOR(NO_API, UADSDialogueWidgetInterface); \
+	DEFINE_VTABLE_PTR_HELPER_CTOR_CALLER(UADSDialogueWidgetInterface); \
+private: \
+	/** Private move- and copy-constructors, should never be used */ \
+	NO_API UADSDialogueWidgetInterface(UADSDialogueWidgetInterface&&); \
+	NO_API UADSDialogueWidgetInterface(const UADSDialogueWidgetInterface&); \
+public: \
+	NO_API virtual ~UADSDialogueWidgetInterface();
+
+
+#define FID_build_U5M_Marketplace_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentDialogueSystem_Public_ADSDialogueWidgetInterface_h_16_ENHANCED_CONSTRUCTORS \
+	/** Standard constructor, called after all reflected properties have been initialized */ \
+	NO_API UADSDialogueWidgetInterface(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get()); \
+private: \
+	/** Private move- and copy-constructors, should never be used */ \
+	NO_API UADSDialogueWidgetInterface(UADSDialogueWidgetInterface&&); \
+	NO_API UADSDialogueWidgetInterface(const UADSDialogueWidgetInterface&); \
+public: \
+	DECLARE_VTABLE_PTR_HELPER_CTOR(NO_API, UADSDialogueWidgetInterface); \
+	DEFINE_VTABLE_PTR_HELPER_CTOR_CALLER(UADSDialogueWidgetInterface); \
+	DEFINE_ABSTRACT_DEFAULT_OBJECT_INITIALIZER_CONSTRUCTOR_CALL(UADSDialogueWidgetInterface) \
+	NO_API virtual ~UADSDialogueWidgetInterface();
+
+
+#define FID_build_U5M_Marketplace_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentDialogueSystem_Public_ADSDialogueWidgetInterface_h_16_GENERATED_UINTERFACE_BODY() \
+private: \
+	static void StaticRegisterNativesUADSDialogueWidgetInterface(); \
+	friend struct Z_Construct_UClass_UADSDialogueWidgetInterface_Statics; \
+public: \
+	DECLARE_CLASS(UADSDialogueWidgetInterface, UInterface, COMPILED_IN_FLAGS(CLASS_Abstract | CLASS_Interface), CASTCLASS_None, TEXT("/Script/AscentDialogueSystem"), NO_API) \
+	DECLARE_SERIALIZER(UADSDialogueWidgetInterface)
+
+
+#define FID_build_U5M_Marketplace_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentDialogueSystem_Public_ADSDialogueWidgetInterface_h_16_GENERATED_BODY_LEGACY \
+		PRAGMA_DISABLE_DEPRECATION_WARNINGS \
+	FID_build_U5M_Marketplace_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentDialogueSystem_Public_ADSDialogueWidgetInterface_h_16_GENERATED_UINTERFACE_BODY() \
+	FID_build_U5M_Marketplace_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentDialogueSystem_Public_ADSDialogueWidgetInterface_h_16_STANDARD_CONSTRUCTORS \
+	PRAGMA_ENABLE_DEPRECATION_WARNINGS
+
+
+#define FID_build_U5M_Marketplace_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentDialogueSystem_Public_ADSDialogueWidgetInterface_h_16_GENERATED_BODY \
+	PRAGMA_DISABLE_DEPRECATION_WARNINGS \
+	FID_build_U5M_Marketplace_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentDialogueSystem_Public_ADSDialogueWidgetInterface_h_16_GENERATED_UINTERFACE_BODY() \
+	FID_build_U5M_Marketplace_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentDialogueSystem_Public_ADSDialogueWidgetInterface_h_16_ENHANCED_CONSTRUCTORS \
+private: \
+	PRAGMA_ENABLE_DEPRECATION_WARNINGS
+
+
+#define FID_build_U5M_Marketplace_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentDialogueSystem_Public_ADSDialogueWidgetInterface_h_16_INCLASS_IINTERFACE_NO_PURE_DECLS \
+protected: \
+	virtual ~IADSDialogueWidgetInterface() {} \
+public: \
+	typedef UADSDialogueWidgetInterface UClassType; \
+	typedef IADSDialogueWidgetInterface ThisClass; \
+	static void Execute_SetupWithDialogue(UObject* O, UADSDialogue* dialogueToPlay); \
+	virtual UObject* _getUObject() const { return nullptr; }
+
+
+#define FID_build_U5M_Marketplace_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentDialogueSystem_Public_ADSDialogueWidgetInterface_h_16_INCLASS_IINTERFACE \
+protected: \
+	virtual ~IADSDialogueWidgetInterface() {} \
+public: \
+	typedef UADSDialogueWidgetInterface UClassType; \
+	typedef IADSDialogueWidgetInterface ThisClass; \
+	static void Execute_SetupWithDialogue(UObject* O, UADSDialogue* dialogueToPlay); \
+	virtual UObject* _getUObject() const { return nullptr; }
+
+
+#define FID_build_U5M_Marketplace_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentDialogueSystem_Public_ADSDialogueWidgetInterface_h_14_PROLOG
+#define FID_build_U5M_Marketplace_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentDialogueSystem_Public_ADSDialogueWidgetInterface_h_22_GENERATED_BODY_LEGACY \
+PRAGMA_DISABLE_DEPRECATION_WARNINGS \
+public: \
+	FID_build_U5M_Marketplace_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentDialogueSystem_Public_ADSDialogueWidgetInterface_h_16_SPARSE_DATA \
+	FID_build_U5M_Marketplace_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentDialogueSystem_Public_ADSDialogueWidgetInterface_h_16_RPC_WRAPPERS \
+	FID_build_U5M_Marketplace_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentDialogueSystem_Public_ADSDialogueWidgetInterface_h_16_ACCESSORS \
+	FID_build_U5M_Marketplace_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentDialogueSystem_Public_ADSDialogueWidgetInterface_h_16_CALLBACK_WRAPPERS \
+	FID_build_U5M_Marketplace_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentDialogueSystem_Public_ADSDialogueWidgetInterface_h_16_INCLASS_IINTERFACE \
+public: \
+PRAGMA_ENABLE_DEPRECATION_WARNINGS
+
+
+#define FID_build_U5M_Marketplace_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentDialogueSystem_Public_ADSDialogueWidgetInterface_h_22_GENERATED_BODY \
+PRAGMA_DISABLE_DEPRECATION_WARNINGS \
+public: \
+	FID_build_U5M_Marketplace_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentDialogueSystem_Public_ADSDialogueWidgetInterface_h_16_SPARSE_DATA \
+	FID_build_U5M_Marketplace_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentDialogueSystem_Public_ADSDialogueWidgetInterface_h_16_RPC_WRAPPERS_NO_PURE_DECLS \
+	FID_build_U5M_Marketplace_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentDialogueSystem_Public_ADSDialogueWidgetInterface_h_16_ACCESSORS \
+	FID_build_U5M_Marketplace_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentDialogueSystem_Public_ADSDialogueWidgetInterface_h_16_CALLBACK_WRAPPERS \
+	FID_build_U5M_Marketplace_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentDialogueSystem_Public_ADSDialogueWidgetInterface_h_16_INCLASS_IINTERFACE_NO_PURE_DECLS \
+private: \
+PRAGMA_ENABLE_DEPRECATION_WARNINGS
+
+
+template<> ASCENTDIALOGUESYSTEM_API UClass* StaticClass<class UADSDialogueWidgetInterface>();
+
+#undef CURRENT_FILE_ID
+#define CURRENT_FILE_ID FID_build_U5M_Marketplace_Sync_LocalBuilds_PluginTemp_HostProject_Plugins_AscentToolset_Source_AscentDialogueSystem_Public_ADSDialogueWidgetInterface_h
+
+
+PRAGMA_ENABLE_DEPRECATION_WARNINGS

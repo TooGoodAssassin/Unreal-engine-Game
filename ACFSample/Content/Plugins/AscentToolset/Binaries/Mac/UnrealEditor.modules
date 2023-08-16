@@ -1,0 +1,14 @@
+{
+	"BuildId": "25360045",
+	"Modules": 
+	{
+		"AGSGraphEditor": "UnrealEditor-AGSGraphEditor.dylib",
+		"AGSGraphRuntime": "UnrealEditor-AGSGraphRuntime.dylib",
+		"AscentDialogueSystem": "UnrealEditor-AscentDialogueSystem.dylib",
+		"AscentDialogueSystemEditor": "UnrealEditor-AscentDialogueSystemEditor.dylib",
+		"AscentQuestSystem": "UnrealEditor-AscentQuestSystem.dylib",
+		"AscentQuestSystemEditor": "UnrealEditor-AscentQuestSystemEditor.dylib",
+		"AscentStateMachine": "UnrealEditor-AscentStateMachine.dylib",
+		"AscentStateMachineEditor": "UnrealEditor-AscentStateMachineEditor.dylib"
+	}
+}

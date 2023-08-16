@@ -1,0 +1,13 @@
+/Users/build/Build/U5M-Marketplace-Mac/Sync/LocalBuilds/PluginTemp/HostProject/Plugins/AscentToolset/Source/AscentQuestSystem/Public/AQSQuestObjective.h
+/Users/build/Build/U5M-Marketplace-Mac/Sync/LocalBuilds/PluginTemp/HostProject/Plugins/AscentToolset/Source/AscentQuestSystem/Public/AQSTypes.h
+/Users/build/Build/U5M-Marketplace-Mac/Sync/LocalBuilds/PluginTemp/HostProject/Plugins/AscentToolset/Source/AscentQuestSystem/Public/AQSQuestTargetComponent.h
+/Users/build/Build/U5M-Marketplace-Mac/Sync/LocalBuilds/PluginTemp/HostProject/Plugins/AscentToolset/Source/AscentQuestSystem/Public/AQSQuestManagerComponent.h
+/Users/build/Build/U5M-Marketplace-Mac/Sync/LocalBuilds/PluginTemp/HostProject/Plugins/AscentToolset/Source/AscentQuestSystem/Public/AQSQuestFunctionLibrary.h
+/Users/build/Build/U5M-Marketplace-Mac/Sync/LocalBuilds/PluginTemp/HostProject/Plugins/AscentToolset/Source/AscentQuestSystem/Public/Graph/AQSObjectiveNode.h
+/Users/build/Build/U5M-Marketplace-Mac/Sync/LocalBuilds/PluginTemp/HostProject/Plugins/AscentToolset/Source/AscentQuestSystem/Public/Graph/AQSEdge.h
+/Users/build/Build/U5M-Marketplace-Mac/Sync/LocalBuilds/PluginTemp/HostProject/Plugins/AscentToolset/Source/AscentQuestSystem/Public/Graph/AQSQuestSuccededNode.h
+/Users/build/Build/U5M-Marketplace-Mac/Sync/LocalBuilds/PluginTemp/HostProject/Plugins/AscentToolset/Source/AscentQuestSystem/Public/Graph/AQSQuest.h
+/Users/build/Build/U5M-Marketplace-Mac/Sync/LocalBuilds/PluginTemp/HostProject/Plugins/AscentToolset/Source/AscentQuestSystem/Public/Graph/AQSQuestFailedNode.h
+/Users/build/Build/U5M-Marketplace-Mac/Sync/LocalBuilds/PluginTemp/HostProject/Plugins/AscentToolset/Source/AscentQuestSystem/Public/Graph/AQSStartQuestNode.h
+/Users/build/Build/U5M-Marketplace-Mac/Sync/LocalBuilds/PluginTemp/HostProject/Plugins/AscentToolset/Source/AscentQuestSystem/Public/Graph/AQSBaseNode.h
+/Users/build/Build/U5M-Marketplace-Mac/Sync/LocalBuilds/PluginTemp/HostProject/Plugins/AscentToolset/Source/AscentQuestSystem/Public/Graph/AQSFinishQuestNode.h

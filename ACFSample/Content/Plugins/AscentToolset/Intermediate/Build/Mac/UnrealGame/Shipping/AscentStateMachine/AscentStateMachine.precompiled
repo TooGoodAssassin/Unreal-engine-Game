@@ -1,0 +1,8 @@
+{
+	"OutputFiles": [
+		"../../../arm64/UnrealGame/Shipping/AscentStateMachine/Module.AscentStateMachine.cpp.o",
+		"../../../arm64/UnrealGame/Shipping/AscentStateMachine/Module.AscentStateMachine.cpp.o",
+		"../../../x64/UnrealGame/Shipping/AscentStateMachine/Module.AscentStateMachine.cpp.o",
+		"../../../x64/UnrealGame/Shipping/AscentStateMachine/Module.AscentStateMachine.cpp.o"
+	]
+}

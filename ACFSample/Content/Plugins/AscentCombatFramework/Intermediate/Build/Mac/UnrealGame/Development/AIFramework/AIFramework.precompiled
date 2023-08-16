@@ -1,0 +1,16 @@
+{
+	"OutputFiles": [
+		"../../../arm64/UnrealGame/Development/AIFramework/Module.AIFramework.1_of_3.cpp.o",
+		"../../../arm64/UnrealGame/Development/AIFramework/Module.AIFramework.2_of_3.cpp.o",
+		"../../../arm64/UnrealGame/Development/AIFramework/Module.AIFramework.3_of_3.cpp.o",
+		"../../../arm64/UnrealGame/Development/AIFramework/Module.AIFramework.1_of_3.cpp.o",
+		"../../../arm64/UnrealGame/Development/AIFramework/Module.AIFramework.2_of_3.cpp.o",
+		"../../../arm64/UnrealGame/Development/AIFramework/Module.AIFramework.3_of_3.cpp.o",
+		"../../../x64/UnrealGame/Development/AIFramework/Module.AIFramework.1_of_3.cpp.o",
+		"../../../x64/UnrealGame/Development/AIFramework/Module.AIFramework.2_of_3.cpp.o",
+		"../../../x64/UnrealGame/Development/AIFramework/Module.AIFramework.3_of_3.cpp.o",
+		"../../../x64/UnrealGame/Development/AIFramework/Module.AIFramework.1_of_3.cpp.o",
+		"../../../x64/UnrealGame/Development/AIFramework/Module.AIFramework.2_of_3.cpp.o",
+		"../../../x64/UnrealGame/Development/AIFramework/Module.AIFramework.3_of_3.cpp.o"
+	]
+}
