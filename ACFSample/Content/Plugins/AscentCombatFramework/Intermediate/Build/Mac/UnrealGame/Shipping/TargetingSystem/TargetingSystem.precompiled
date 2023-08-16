@@ -1,8 +1,0 @@
-{
-	"OutputFiles": [
-		"../../../arm64/UnrealGame/Shipping/TargetingSystem/Module.TargetingSystem.cpp.o",
-		"../../../arm64/UnrealGame/Shipping/TargetingSystem/Module.TargetingSystem.cpp.o",
-		"../../../x64/UnrealGame/Shipping/TargetingSystem/Module.TargetingSystem.cpp.o",
-		"../../../x64/UnrealGame/Shipping/TargetingSystem/Module.TargetingSystem.cpp.o"
-	]
-}

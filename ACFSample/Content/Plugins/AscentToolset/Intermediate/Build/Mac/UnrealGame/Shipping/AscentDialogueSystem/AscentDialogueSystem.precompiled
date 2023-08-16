@@ -1,8 +1,0 @@
-{
-	"OutputFiles": [
-		"../../../arm64/UnrealGame/Shipping/AscentDialogueSystem/Module.AscentDialogueSystem.cpp.o",
-		"../../../arm64/UnrealGame/Shipping/AscentDialogueSystem/Module.AscentDialogueSystem.cpp.o",
-		"../../../x64/UnrealGame/Shipping/AscentDialogueSystem/Module.AscentDialogueSystem.cpp.o",
-		"../../../x64/UnrealGame/Shipping/AscentDialogueSystem/Module.AscentDialogueSystem.cpp.o"
-	]
-}

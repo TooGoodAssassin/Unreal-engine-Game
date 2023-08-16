@@ -1,8 +1,0 @@
-{
-	"OutputFiles": [
-		"../../../arm64/UnrealGame/Development/CraftingSystem/Module.CraftingSystem.cpp.o",
-		"../../../arm64/UnrealGame/Development/CraftingSystem/Module.CraftingSystem.cpp.o",
-		"../../../x64/UnrealGame/Development/CraftingSystem/Module.CraftingSystem.cpp.o",
-		"../../../x64/UnrealGame/Development/CraftingSystem/Module.CraftingSystem.cpp.o"
-	]
-}

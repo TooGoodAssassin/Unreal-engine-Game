@@ -1,8 +1,0 @@
-{
-	"OutputFiles": [
-		"../../../arm64/UnrealGame/Development/AscentStateMachine/Module.AscentStateMachine.cpp.o",
-		"../../../arm64/UnrealGame/Development/AscentStateMachine/Module.AscentStateMachine.cpp.o",
-		"../../../x64/UnrealGame/Development/AscentStateMachine/Module.AscentStateMachine.cpp.o",
-		"../../../x64/UnrealGame/Development/AscentStateMachine/Module.AscentStateMachine.cpp.o"
-	]
-}

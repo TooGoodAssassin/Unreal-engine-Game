@@ -1,8 +1,0 @@
-{
-	"OutputFiles": [
-		"..\\..\\..\\x64\\UnrealGame\\Shipping\\AscentCombatFramework\\Module.AscentCombatFramework.1_of_4.cpp.obj",
-		"..\\..\\..\\x64\\UnrealGame\\Shipping\\AscentCombatFramework\\Module.AscentCombatFramework.2_of_4.cpp.obj",
-		"..\\..\\..\\x64\\UnrealGame\\Shipping\\AscentCombatFramework\\Module.AscentCombatFramework.3_of_4.cpp.obj",
-		"..\\..\\..\\x64\\UnrealGame\\Shipping\\AscentCombatFramework\\Module.AscentCombatFramework.4_of_4.cpp.obj"
-	]
-}

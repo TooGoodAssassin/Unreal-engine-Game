@@ -1,8 +1,0 @@
-{
-	"OutputFiles": [
-		"../../../arm64/UnrealGame/Shipping/VehicleSystem/Module.VehicleSystem.cpp.o",
-		"../../../arm64/UnrealGame/Shipping/VehicleSystem/Module.VehicleSystem.cpp.o",
-		"../../../x64/UnrealGame/Shipping/VehicleSystem/Module.VehicleSystem.cpp.o",
-		"../../../x64/UnrealGame/Shipping/VehicleSystem/Module.VehicleSystem.cpp.o"
-	]
-}
